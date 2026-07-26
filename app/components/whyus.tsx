@@ -4,13 +4,18 @@ export default function WhyUs() {
         <div className="container">
             <div className="row g-5 align-items-center">
                 <div className="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <p className="section-title bg-white text-start text-primary pe-3">Why Us!</p>
-                    <h1 className="mb-4">Few Reasons Why People Choosing Us!</h1>
-                    <p className="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
-                    <p><i className="fa fa-check text-primary me-3"></i>Justo magna erat amet</p>
-                    <p><i className="fa fa-check text-primary me-3"></i>Aliqu diam amet diam et eos</p>
-                    <p><i className="fa fa-check text-primary me-3"></i>Clita erat ipsum et lorem et sit</p>
-                    <a className="btn btn-secondary rounded-pill py-3 px-5 mt-3" href="">Explore More</a>
+                    <p className="section-title bg-white text-start text-primary pe-3">Why Choose Shivam Dairy?</p>
+                    <h1 className="mb-4">Commitments</h1>
+                    <p className="mb-4">Every product carrying the Shivam Dairy name reflects our commitment to quality, hygiene,
+and customer satisfaction. We continuously strive to provide dairy products that meet the
+highest standards while supporting healthier lifestyles for families.</p>
+                    <p><i className="fa fa-check text-primary me-3"></i>Fresh milk sourced from trusted dairy farmers</p>
+                    <p><i className="fa fa-check text-primary me-3"></i>Hygienic processing with modern pasteurization technology</p>
+                    <p><i className="fa fa-check text-primary me-3"></i>Strict quality checks at every production stage</p>
+                    <p><i className="fa fa-check text-primary me-3"></i>Safe packaging that preserves product quality</p>
+                    <p><i className="fa fa-check text-primary me-3"></i>Trusted by households for everyday dairy needs</p>
+
+                    {/* <a className="btn btn-secondary rounded-pill py-3 px-5 mt-3" href="">Explore More</a> */}
                 </div>
                 <div className="col-lg-6">
                     <div className="rounded overflow-hidden">

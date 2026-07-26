@@ -501,3 +501,7 @@
     letter-spacing: 1px;
     box-shadow: none;
 }
+
+.bg-secondary {
+    background: #29b6f6 !important;
+}

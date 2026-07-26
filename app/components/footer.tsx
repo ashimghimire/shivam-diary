@@ -4,10 +4,16 @@ export default function Footer() {
         <div className="container py-5">
             <div className="row g-5">
                 <div className="col-lg-3 col-md-6">
-                    <h5 className="text-white mb-4">Our Office</h5>
-                    <p className="mb-2"><i className="fa fa-map-marker-alt me-3"></i>123 Street, New York, USA</p>
-                    <p className="mb-2"><i className="fa fa-phone-alt me-3"></i>+012 345 67890</p>
-                    <p className="mb-2"><i className="fa fa-envelope me-3"></i>info@example.com</p>
+                    <h5 className="text-white mb-4">Shivam Dairy Pvt. Ltd</h5>
+                    <p className="mb-2"><i className="fa fa-map-marker-alt me-3"></i>Bhaktapur Industrial Area</p>
+                    <p className="mb-2"><i className="fa fa-map-marker-alt me-3"></i>Byasi-15, Bhaktapur</p>
+                    <p className="mb-2"><i className="fa fa-map-marker-alt me-3"></i>Bagmati, Nepal</p>
+
+                    <p className="mb-2"><i className="fa fa-phone-alt me-3"></i>+01-6610704</p>
+                    <p className="mb-2"><i className="fa fa-phone-alt me-3"></i>9851037564, 9841552810</p>
+                    <h5 className="text-white mt-1">Sales and Marketing</h5>
+                    <p className="mb-2"><i className="fa fa-phone-alt me-3"></i>9851037564, 9841552810</p>
+
                     <div className="d-flex pt-3">
                         <a className="btn btn-square btn-secondary rounded-circle me-2" href="https://twitter.com"><i className="fab fa-twitter"></i></a>
                         <a className="btn btn-square btn-secondary rounded-circle me-2" href="https://www.facebook.com/shivamdairynp"><i className="fab fa-facebook-f"></i></a>
@@ -25,12 +31,12 @@ export default function Footer() {
                 </div>
                 <div className="col-lg-3 col-md-6">
                     <h5 className="text-white mb-4">Business Hours</h5>
-                    <p className="mb-1">Monday - Friday</p>
+                    <p className="mb-1">Sunday - Friday</p>
                     <h6 className="text-light">09:00 am - 07:00 pm</h6>
                     <p className="mb-1">Saturday</p>
-                    <h6 className="text-light">09:00 am - 12:00 pm</h6>
-                    <p className="mb-1">Sunday</p>
                     <h6 className="text-light">Closed</h6>
+
+                    
                 </div>
                 <div className="col-lg-3 col-md-6">
                     <h5 className="text-white mb-4">Newsletter</h5>
@@ -47,10 +53,10 @@ export default function Footer() {
         <div className="container">
             <div className="row">
                 <div className="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                    &copy; <a className="fw-semi-bold" href="#">Your Site Name</a>, All Right Reserved.
+                    &copy; <a className="fw-semi-bold" href="#">Shivamdairy.com.np</a>, All Right Reserved.
                 </div>
                 <div className="col-md-6 text-center text-md-end">
-                    Designed By <a className="fw-semi-bold" href="https://htmlcodex.com">HTML Codex</a>
+                    Designed By <a className="fw-semi-bold" href="">Asim Ghimire</a>
                 </div>
             </div>
         </div>
