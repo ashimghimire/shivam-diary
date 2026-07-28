@@ -15,7 +15,7 @@ highest standards while supporting healthier lifestyles for families.</p>
                     <p><i className="fa fa-check text-primary me-3"></i>Safe packaging that preserves product quality</p>
                     <p><i className="fa fa-check text-primary me-3"></i>Trusted by households for everyday dairy needs</p>
 
-                    {/* <a className="btn btn-secondary rounded-pill py-3 px-5 mt-3" href="">Explore More</a> */}
+                    <a className="btn btn-secondary rounded-pill py-3 px-5 mt-3" href="">Explore More</a>
                 </div>
                 <div className="col-lg-6">
                     <div className="rounded overflow-hidden">

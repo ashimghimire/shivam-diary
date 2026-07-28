@@ -12,13 +12,13 @@ export default function AboutUs() {
                             </div>
                         </div>
                         <div className="col-6 wow fadeIn" data-wow-delay="0.1s">
-                            <img className="img-fluid rounded" src="img/service-1.jpg" alt="Service 1"/>
+                            <img className="img-fluid rounded" src="img/image1.png" alt="Service 1"/>
                         </div>
                         <div className="col-6 wow fadeIn" data-wow-delay="0.3s">
-                            <img className="img-fluid rounded" src="img/service-2.jpg" alt="Service 2"/>
+                            <img className="img-fluid rounded" src="img/image2.jpeg" alt="Service 2"/>
                         </div>
                         <div className="col-6 wow fadeIn" data-wow-delay="0.5s">
-                            <img className="img-fluid rounded" src="img/service-3.jpg" alt="Service 3"/>
+                            <img className="img-fluid rounded" src="img/image1.png" alt="Service 3"/>
                         </div>
                     </div>
                 </div>

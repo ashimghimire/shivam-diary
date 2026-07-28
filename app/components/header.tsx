@@ -45,10 +45,10 @@ export default function Header() {
                 style={{ maxHeight: "90px", width: "auto" }}
             />
         </a>
-        <button type="button" className="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+        {/* <button type="button" className="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
             <span className="navbar-toggler-icon"></span>
-        </button>
-        <div className="collapse navbar-collapse" id="navbarCollapse">
+        </button> */}
+        {/* <div className="collapse navbar-collapse" id="navbarCollapse">
             <div className="navbar-nav ms-auto p-1 p-lg-0">
                 <a href="index.html" className="nav-item nav-link active">Home</a>
                 <a href="about.html" className="nav-item nav-link">About</a>
@@ -69,7 +69,7 @@ export default function Header() {
             <div className="border-start ps-2 d-none d-lg-block">
                 <button type="button" className="btn btn-sm p-0"><i className="fa fa-search"></i></button>
             </div>
-        </div>
+        </div> */}
     </nav>
   </>;
 }

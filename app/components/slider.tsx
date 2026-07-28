@@ -6,7 +6,7 @@ export default function Slider() {
             <img
                 src="/img/logo-shivam.png"
                 alt="Shivam Dairy Logo"
-                className="img-fluid rounded-circle"
+                className="img-fluid bg-transparent rounded-circle"
                 style={{ maxHeight: "90px", width: "90px", objectFit: "cover" }}
             />
         </a>

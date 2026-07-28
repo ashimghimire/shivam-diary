@@ -19,10 +19,10 @@ export default function Home() {
     <Slider/>
     <AboutUs/>
     <WhyUs/>
-    <Services/>
+    {/* <Services/> */}
     <Products/>
-    <Team/>
-    <Testomonial/>
+    {/* <Team/> */}
+    {/* <Testomonial/> */}
     <Footer/> 
     </>
   );
