@@ -3,7 +3,7 @@ import Image from "next/image";
 import "../grid.css";
 import { useState } from "react";
 
-const ProductItem = ({ src, name }) => {
+const ProductItem = ({ src, name }: { src: string; name: string }) => {
   const [zoomed, setZoomed] = useState(false);
 
   const toggleZoom = () => {
