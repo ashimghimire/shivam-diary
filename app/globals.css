@@ -24,3 +24,14 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.carousel-inner {
+  height: 180px; /* default height */
+}
+
+/* Mobile view (xs: <576px) */
+@media (max-width: 576px) {
+  .carousel-inner {
+    height: 90px; /* half of 180px */
+  }
+}

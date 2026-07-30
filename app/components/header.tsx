@@ -29,14 +29,16 @@ export default function Header() {
             </div>
             <div className="col-lg-6 text-end">
                 <div className="h-100 bg-secondary d-inline-flex align-items-center text-dark py-1 px-3">
-                    <span className="me-2 fw-semi-bold"><i className="fa fa-phone-alt me-2"></i>Call Us:</span>
-                    <span>+977 9862259634</span>
+                    <span className="me-2 fw-semi-bold"><i className="fa fa-phone-alt me-2"></i></span>
+                    <span><strong><a className="text-decoration-underline" href="https://wa.me/9779851037564" target="_blank">+977 9851037564</a>, <a className="text-decoration-underline" href="https://wa.me/9779841552810" target="_blank">+977 9841552810</a></strong></span>
                 </div>
             </div>
         </div>
     </div>
 
     <nav className={`navbar navbar-expand-lg bg-white navbar-light sticky-top py-1 px-3 px-lg-4 ${showNav ? "d-block" : "d-none"}`} style={{ maxHeight: "100px", zIndex: 1050, top: 0 }}>
+        <div style={{ width: "auto" }} className="d-flex align-items-center justify-content-between w-100">
+        <div className="col-md-6 col-xs-2 col-sm-6 d-flex">
         <a href="#" className="navbar-brand d-flex align-items-center">
             <img
                 src="/img/logo-shivam.png"
@@ -45,6 +47,42 @@ export default function Header() {
                 style={{ maxHeight: "90px", width: "auto" }}
             />
         </a>
+        </div>
+
+        <div className="col-md-6 col-sm-6 col-xs-6 d-none d-md-flex ">
+        <ul className="navbar-nav ms-auto">
+               <li className="nav-item"><a className="nav-link" href="#"><i className="bi bi-house-door-fill"></i></a></li>
+        <li className="nav-item"><a className="nav-link" href="/products">Products</a></li>
+        <li className="nav-item"><a className="nav-link" href="/about">About Us</a></li>
+        {/* <li className="nav-item"><a className="nav-link" href="/contact">Contact</a></li> */}
+        </ul>
+       </div>
+       <div className="col-md-6 col-sm-6 col-xs-6 d-flex d-md-none justify-content-end">
+       <ul>
+        <li className="nav-item dropdown">
+        <a
+            className="nav-link dropdown-toggle"
+            href="#"
+            id="navbarDropdown"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+        >
+            <span className="navbar-toggler-icon"></span>
+        </a>
+        <ul className="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a className="dropdown-item" href="/products">Products</a></li>
+            <li><hr className="dropdown-divider"/></li>
+            <li><a className="dropdown-item" href="/about">About Us</a></li>
+            <li><hr className="dropdown-divider"/></li>
+            <li><a className="dropdown-item" href="/faq">FAQ</a></li>
+        </ul>
+        </li>
+
+        </ul>  
+              </div>          
+        </div>
+    
         {/* <button type="button" className="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
             <span className="navbar-toggler-icon"></span>
         </button> */}

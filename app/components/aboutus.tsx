@@ -7,12 +7,12 @@ export default function AboutUs() {
                     <div className="row g-2">
                         <div className="col-6 position-relative wow fadeIn" data-wow-delay="0.7s">
                             <div className="about-experience bg-secondary rounded">
-                                <h1 className="display-1 mb-0">25</h1>
+                                <h1 className="display-1 mb-0">11</h1>
                                 <small className="fs-5 fw-bold">Years Experience</small>
                             </div>
                         </div>
                         <div className="col-6 wow fadeIn" data-wow-delay="0.1s">
-                            <img className="img-fluid rounded" src="img/image1.png" alt="Service 1"/>
+                            <img className="img-fluid rounded" src="img/image0.png" alt="Service 1"/>
                         </div>
                         <div className="col-6 wow fadeIn" data-wow-delay="0.3s">
                             <img className="img-fluid rounded" src="img/image2.jpeg" alt="Service 2"/>

@@ -12,7 +12,7 @@ export default function Slider() {
         </a>
     </nav>
         <div id="header-carousel" className="carousel slide" data-bs-ride="carousel">
-            <div className="carousel-inner h-180">
+            <div className="carousel-inner">
                 <div className="carousel-item active">
                     <img className="w-100 img-fluid" src="/img/carousel-1.png" alt="Carousel Image 1"/>
                     <div className="carousel-caption">
