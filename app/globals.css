@@ -26,12 +26,18 @@ body {
 }
 
 .carousel-inner {
-  height: 180px; /* default height */
+  max-height: 680px; 
 }
 
 /* Mobile view (xs: <576px) */
 @media (max-width: 576px) {
   .carousel-inner {
-    height: 90px; /* half of 180px */
+    height: 480px; 
   }
+}
+
+.dropdown-menu[data-bs-popper] {
+    top: 159% !important;
+    left: -99% !important;
+    margin-top: .125rem !important;
 }

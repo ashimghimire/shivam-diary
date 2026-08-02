@@ -28,19 +28,23 @@ highest standards while supporting healthier lifestyles for families.</p>
                                 </div>
                             </div>
                             <div className="col-sm-6 wow fadeIn" data-wow-delay="0.3s">
-                                
+                                <div className="text-center bg-secondary py-5 px-4">
+                                    <img className="img-fluid mb-4" src="img/animal.png" alt="Experience"/>
+                                    <h1 className="display-6 text-white" data-toggle="counter-up">50+</h1>
+                                    <span className="fs-5 fw-semi-bold text-secondary">Local Farmers</span>
+                                </div>
                             </div>
                             <div className="col-sm-6 wow fadeIn" data-wow-delay="0.5s">
                                 <div className="text-center bg-secondary py-5 px-4">
-                                    <img className="img-fluid mb-4" src="img/animal.png" alt="Animal"/>
-                                    <h1 className="display-6" data-toggle="counter-up">5</h1>
-                                    <span className="fs-5 fw-semi-bold text-primary">Total Products</span>
+                                    <img className="img-fluid mb-4" src="img/award.png" alt="Animal"/>
+                                    <h1 className="display-6" data-toggle="counter-up">200+</h1>
+                                    <span className="fs-5 fw-semi-bold text-primary">Retailer Partners</span>
                                 </div>
                             </div>
                             <div className="col-sm-6 wow fadeIn" data-wow-delay="0.7s">
                                 <div className="text-center bg-primary py-5 px-4">
                                     <img className="img-fluid mb-4" src="img/client.png" alt="Client"/>
-                                    <h1 className="display-6 text-white" data-toggle="counter-up">1000</h1>
+                                    <h1 className="display-6 text-white" data-toggle="counter-up">20000+</h1>
                                     <span className="fs-5 fw-semi-bold text-secondary">Happy Clients</span>
                                 </div>
                             </div>
