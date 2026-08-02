@@ -38,7 +38,7 @@ highest standards while supporting healthier lifestyles for families.</p>
                                 <div className="text-center bg-secondary py-5 px-4">
                                     <img className="img-fluid mb-4" src="img/award.png" alt="Animal"/>
                                     <h1 className="display-6" data-toggle="counter-up">200+</h1>
-                                    <span className="fs-5 fw-semi-bold text-primary">Retailer Partners</span>
+                                    <span className="fs-5 fw-semi-bold text-primary">Retailer</span>
                                 </div>
                             </div>
                             <div className="col-sm-6 wow fadeIn" data-wow-delay="0.7s">
