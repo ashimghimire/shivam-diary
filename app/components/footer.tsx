@@ -31,10 +31,10 @@ return <>
                     <p className="mb-2"><i className="fa fa-phone-alt me-3"></i>9851037564, 9841552810</p>
 
                     <div className="d-flex pt-3">
-                        <a className="btn btn-square btn-secondary rounded-circle me-2" href="https://twitter.com"><i className="fab fa-twitter"></i></a>
+                        {/* <a className="btn btn-square btn-secondary rounded-circle me-2" href="https://twitter.com"><i className="fab fa-twitter"></i></a> */}
                         <a className="btn btn-square btn-secondary rounded-circle me-2" href="https://www.facebook.com/shivamdairynp"><i className="fab fa-facebook-f"></i></a>
-                        <a className="btn btn-square btn-secondary rounded-circle me-2" href="https://www.youtube.com"><i className="fab fa-youtube"></i></a>
-                        <a className="btn btn-square btn-secondary rounded-circle me-2" href="https://www.linkedin.com"><i className="fab fa-linkedin-in"></i></a>
+                        {/* <a className="btn btn-square btn-secondary rounded-circle me-2" href="https://www.youtube.com"><i className="fab fa-youtube"></i></a> */}
+                        <a className="btn btn-square btn-secondary rounded-circle me-2" href="https://www.instagram.com/shivamdairy.np"><i className="fab fa-instagram"></i></a>
                     </div>
                 </div>
                 <div className="col-lg-3 col-md-6">
