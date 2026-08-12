@@ -53,6 +53,7 @@ export default function Header() {
                <li className="nav-item"><a className="nav-link" href="#"><i className="bi bi-house-door-fill"></i></a></li>
         <li className="nav-item"><a className="nav-link" href="/products">Products</a></li>
         <li className="nav-item"><a className="nav-link" href="/about">About Us</a></li>
+                <li className="nav-item"><a className="nav-link" href="/contact-us">Contact Us</a></li>
         {/* <li className="nav-item"><a className="nav-link" href="/contact">Contact</a></li> */}
         </ul>
        </div>

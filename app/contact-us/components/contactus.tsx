@@ -15,10 +15,10 @@ export default function ContactUs() {
 <span className="mb-2"><i className="fa fa-map-marker-alt me-3"></i>Byasi-15, Bhaktapur</span><br/>
 <span className="mb-2"><i className="fa fa-map-marker-alt me-3"></i>Bagmati, Nepal</span><br/>
 <hr/>
-<span className="mb-2"><i className="fa fa-phone-alt me-3"></i><b>9851037564, 9841552810</b></span>
+<span className="mb-2"><i className="fa fa-phone-alt me-3"></i><b><a href="https://wa.me/9851037564">9851037564</a>, <a href="https://wa.me/9841552810">9841552810</a></b></span>
    <hr/>
    <span className="bg-secondary text-white p-2">Sales & Marketting</span><br/><br/>
-   <span className="mb-2"><i className="fa fa-phone-alt me-3"></i><b>9851037564, 9841552810</b></span> <br/>
+   <span className="mb-2"><i className="fa fa-phone-alt me-3"></i><b><a href="https://wa.me/9851037564">9851037564</a>, <a href="https://wa.me/9841552810">9841552810</a></b></span> <br/>
 
     </div>
     <div className="aboutus-image col-sm-6 col-md-6 col-lg-6 col-xs-12 mt-3">
